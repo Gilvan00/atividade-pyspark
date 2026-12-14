@@ -6,7 +6,7 @@ Preparar os dados de vídeos do YouTube para aplicação de técnicas de Machine
 
 ## Arquivos utilizados
 
-- `videos-tratados-parquet`: conjunto de dados tratado na etapa anterior.
+- `videos-tratados-parquet.parquet`: conjunto de dados tratado na etapa anterior.
 - `preparacao.ipynb`: notebook contendo as operações de preparação dos dados e modelagem.
 
 ## Atividades desenvolvidas
