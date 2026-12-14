@@ -54,3 +54,4 @@ Realizar o tratamento e a integração de diferentes conjuntos de dados relacion
 
 **Observação:** Os arquivos de saída no formato Parquet não foram incluídos no repositório. Eles podem ser gerados novamente executando as células do notebook.
 
+**Observação(2):** O arquivo `USvideos.csv` foi disponibilizado em formato compactado (`USvideos.rar`) para reduzir o tamanho do arquivo no repositório. Para executar integralmente o notebook, é necessário extrair o arquivo e disponibilizar o `USvideos.csv` no caminho indicado no código.
